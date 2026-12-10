@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Merdan 👋
 
-<!--
-**meeeeeeerik/meeeeeeerik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer from Penza, Russia. I build fast, clear interfaces with React and TypeScript.
 
-Here are some ideas to get you started:
+**Stack:** React · TypeScript · Redux Toolkit · MobX · Material UI · SCSS · Vite · Axios · Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Project | Stack | Demo |
+|---|---|---|
+| [TaskFlow](https://github.com/meeeeeeerik/task-manager) — kanban task manager | React, MobX, Node.js | [live](https://task-manager-app-project-by-merdan.netlify.app) |
+| [FinanceTrack](https://github.com/meeeeeeerik/finance-tracker) — personal finance tracker | React, MobX, Recharts | [live](https://finance-tracker-app-project.netlify.app) |
+| [Learnify](https://github.com/meeeeeeerik/course-platform) — online course platform | React, Redux Toolkit | [live](https://course-platform-app.netlify.app) |
+| [Cinemax](https://github.com/meeeeeeerik/cinemax) — movie discovery app | React, MobX, TMDb API | [live](https://cinemax-app-project.netlify.app) |
+| [ThePulse](https://github.com/meeeeeeerik/news-portal) — news portal | React, Redux Toolkit | [live](https://news-portal-project.netlify.app) |
+| [TastyHub](https://github.com/meeeeeeerik/recipe-app) — recipe app | React, MobX | [live](https://recipe-app-project-by-merdan.netlify.app) |
+
+📫 Telegram: [@meeeeeeerik](https://t.me/meeeeeeerik)
+
+Open to remote frontend roles.
